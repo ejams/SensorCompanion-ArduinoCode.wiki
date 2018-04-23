@@ -4,4 +4,10 @@ To use, download the Arduino source file and load it in the Arduino IDE. Once yo
 
 *Before using, ensure that the HC-05 has been paired in the Bluetooth settings of the Android device with pair code 1234 as default.
 
+![](https://github.com/ejams/SensorCompanion-ArduinoCode/blob/master/version2-battery.png)
 
+Figure 1 - This shows an example setup with an Arduino Uno, Battery pack, HC-05 module for Bluetooth and force sensor.
+
+![](https://github.com/ejams/SensorCompanion-ArduinoCode/blob/master/version2-arbitraryFSR-hc05.png)
+
+Figure 2 - Same as above, but USB-powered rather than battery.
